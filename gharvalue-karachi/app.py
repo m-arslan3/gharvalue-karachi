@@ -19,7 +19,6 @@ if str(PROJECT_ROOT) not in sys.path:
 from src.predict import AREA_UNIT_TO_SQYD, load_artifacts, predict_property, format_pkr
 
 APP_NAME = "GharValue Karachi"
-AUTHOR = "Shahzaib Soomro"
 ACCENT, ACCENT2, MUTED = "#14b8a6", "#f59e0b", "#8fa3bf"
 GENERAL, TYPED = "General (72 localities)", "House / Apartment (9 localities)"
 
@@ -81,8 +80,7 @@ def style_fig(fig: go.Figure, height: int) -> go.Figure:
 def main() -> None:
     # ---------- Sidebar: brand + inputs ----------
     with st.sidebar:
-        st.markdown(f'<div class="brand"><div class="logo">🏙️</div><div class="name">{APP_NAME}</div></div>'
-                    f'<div class="by">Built by {AUTHOR}</div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="brand"><div class="logo">🏙️</div><div class="name">{APP_NAME}</div></div>', unsafe_allow_html=True)
         mode = st.radio("Model", [GENERAL, TYPED], key="estimate_mode",
                         help="General combines all residential types. House / Apartment is type-specific where available.")
     typed = mode == TYPED
@@ -225,8 +223,6 @@ def main() -> None:
                    else "https://www.kaggle.com/datasets/swahajraza/karachi-house-prices-dataset-2023")
             st.caption(f"[Dataset source]({url})")
 
-    st.markdown(f'<div class="foot">{APP_NAME} · Educational AI project by {AUTHOR} · Not financial advice</div>',
-                unsafe_allow_html=True)
 
 
 if __name__ == "__main__":

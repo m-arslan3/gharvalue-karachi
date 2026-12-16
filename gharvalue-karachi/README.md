@@ -1,6 +1,6 @@
 # GharValue Karachi
 
-An AI property-price estimator for Karachi, built by **Shahzaib Soomro**.
+An AI property-price estimator for Karachi, built by **Arslan Arain**.
 
 A Streamlit app for historical asking-price estimates with House / Apartment selection,
 price ranges, and property-type-specific locality benchmarks.
